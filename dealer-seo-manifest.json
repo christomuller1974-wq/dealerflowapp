@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-11-28T10:30:26.247Z",
-  "eligibleDealerCount": 36,
-  "pageCount": 36,
-  "sitemapUrlCount": 36,
+  "generatedAt": "2026-11-29T10:28:56.594Z",
+  "eligibleDealerCount": 31,
+  "pageCount": 31,
+  "sitemapUrlCount": 31,
   "dealers": [
     {
       "id": "66305301-95b3-4b71-8f32-8779a0688b92",
@@ -11,22 +11,6 @@
       "province": "Free State",
       "file": "mmg-ford-bethlehem.html",
       "stockCount": 6
-    },
-    {
-      "id": "48c85ce8-5850-40b9-bf73-3bbb51b059bf",
-      "name": "SCOTT AUTO BETHLEHEM",
-      "town": "Bethlehem",
-      "province": "Free State",
-      "file": "scott-auto-bethlehem.html",
-      "stockCount": 27
-    },
-    {
-      "id": "6d4d2e8b-3cd3-44a5-8c97-dd12d7fb169d",
-      "name": "Leon Geeringh Motoring",
-      "town": "Bloemfontein",
-      "province": "Free State",
-      "file": "leon-geeringh-motoring-bloemfontein.html",
-      "stockCount": 18
     },
     {
       "id": "3663e8bf-d797-4279-9ff7-9c6b991212ce",
@@ -98,7 +82,7 @@
       "town": "Pretoria",
       "province": "Gauteng",
       "file": "a-n-n-motors-pretoria.html",
-      "stockCount": 36
+      "stockCount": 38
     },
     {
       "id": "16f12464-cba5-482e-b420-da88b82b0400",
@@ -109,28 +93,12 @@
       "stockCount": 24
     },
     {
-      "id": "195707d1-1b00-4c1d-8b2f-66ac7dce668a",
-      "name": "CMH MAZDA / FOTON HATFIELD",
-      "town": "Pretoria",
-      "province": "Gauteng",
-      "file": "cmh-mazda-foton-hatfield-pretoria.html",
-      "stockCount": 37
-    },
-    {
       "id": "1ad1b46a-6f25-407a-88b3-e6146b1434a6",
       "name": "Krubach auto",
       "town": "Pretoria",
       "province": "Gauteng",
       "file": "krubach-auto-pretoria.html",
-      "stockCount": 3
-    },
-    {
-      "id": "5e4384df-ba3f-4849-8c15-003f8bdfe0f1",
-      "name": "BAKKIE WORLD KLERKSDORP",
-      "town": "Klerksdorp",
-      "province": "North West",
-      "file": "bakkie-world-klerksdorp.html",
-      "stockCount": 22
+      "stockCount": 2
     },
     {
       "id": "c5243339-4f7f-46e0-9ae1-2df1af257c00",
@@ -155,14 +123,6 @@
       "province": "North West",
       "file": "ten-four-auto-klerksdorp.html",
       "stockCount": 20
-    },
-    {
-      "id": "cd877617-b071-4f49-b215-42d68e74b57e",
-      "name": "VX Auto Sales Klerksdorp",
-      "town": "Klerksdorp",
-      "province": "North West",
-      "file": "vx-auto-sales-klerksdorp.html",
-      "stockCount": 23
     },
     {
       "id": "2617ad54-fede-4d3e-9a0f-415cbf3a758f",
