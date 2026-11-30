@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-11-29T10:28:56.594Z",
-  "eligibleDealerCount": 31,
-  "pageCount": 31,
-  "sitemapUrlCount": 31,
+  "generatedAt": "2026-11-30T11:41:02.089Z",
+  "eligibleDealerCount": 29,
+  "pageCount": 29,
+  "sitemapUrlCount": 29,
   "dealers": [
     {
       "id": "66305301-95b3-4b71-8f32-8779a0688b92",
@@ -93,12 +93,28 @@
       "stockCount": 24
     },
     {
+      "id": "195707d1-1b00-4c1d-8b2f-66ac7dce668a",
+      "name": "CMH MAZDA / FOTON HATFIELD",
+      "town": "Pretoria",
+      "province": "Gauteng",
+      "file": "cmh-mazda-foton-hatfield-pretoria.html",
+      "stockCount": 37
+    },
+    {
       "id": "1ad1b46a-6f25-407a-88b3-e6146b1434a6",
       "name": "Krubach auto",
       "town": "Pretoria",
       "province": "Gauteng",
       "file": "krubach-auto-pretoria.html",
       "stockCount": 2
+    },
+    {
+      "id": "5e4384df-ba3f-4849-8c15-003f8bdfe0f1",
+      "name": "BAKKIE WORLD KLERKSDORP",
+      "town": "Klerksdorp",
+      "province": "North West",
+      "file": "bakkie-world-klerksdorp.html",
+      "stockCount": 22
     },
     {
       "id": "c5243339-4f7f-46e0-9ae1-2df1af257c00",
@@ -115,38 +131,6 @@
       "province": "North West",
       "file": "midcity-motors-2-klerksdorp.html",
       "stockCount": 23
-    },
-    {
-      "id": "c01fb0b7-e79b-49d8-9b8a-60251adc7fee",
-      "name": "TEN Four Auto",
-      "town": "Klerksdorp",
-      "province": "North West",
-      "file": "ten-four-auto-klerksdorp.html",
-      "stockCount": 20
-    },
-    {
-      "id": "2617ad54-fede-4d3e-9a0f-415cbf3a758f",
-      "name": "Infinite Auto Potchefstroom",
-      "town": "Potchefstroom",
-      "province": "North West",
-      "file": "infinite-auto-potchefstroom.html",
-      "stockCount": 19
-    },
-    {
-      "id": "ad0face4-dcd6-4431-a515-e098705c6b98",
-      "name": "Penta Now Potchefstroom",
-      "town": "Potchefstroom",
-      "province": "North West",
-      "file": "penta-now-potchefstroom.html",
-      "stockCount": 19
-    },
-    {
-      "id": "daf1f59c-160c-49e3-a561-aa16a09a4edd",
-      "name": "TX Auto Potchefstroom",
-      "town": "Potchefstroom",
-      "province": "North West",
-      "file": "tx-auto-potchefstroom.html",
-      "stockCount": 14
     },
     {
       "id": "493762ef-261c-4303-b5e9-31adb06444a4",
@@ -234,7 +218,7 @@
       "town": "Kuruman",
       "province": "Northern Cape",
       "file": "rupping-dealers-kuruman.html",
-      "stockCount": 36
+      "stockCount": 37
     },
     {
       "id": "5674f6e8-7541-4e82-ba4e-6503ffe10a0f",
