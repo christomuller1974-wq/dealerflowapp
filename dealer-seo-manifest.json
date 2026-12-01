@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T11:41:02.089Z",
+  "generatedAt": "2026-12-01T19:23:26.329Z",
   "eligibleDealerCount": 29,
   "pageCount": 29,
   "sitemapUrlCount": 29,
@@ -66,7 +66,7 @@
       "town": "Boksburg",
       "province": "Gauteng",
       "file": "auto-view-pre-owned-boksburg.html",
-      "stockCount": 37
+      "stockCount": 38
     },
     {
       "id": "c2e0121e-e8bd-4846-92d2-695e7679821b",
@@ -146,7 +146,7 @@
       "town": "Kimberley",
       "province": "Northern Cape",
       "file": "auto-excellence-kby-kimberley.html",
-      "stockCount": 22
+      "stockCount": 23
     },
     {
       "id": "9b95e6a7-64e3-48c2-a579-19eadc6100fb",
@@ -218,7 +218,7 @@
       "town": "Kuruman",
       "province": "Northern Cape",
       "file": "rupping-dealers-kuruman.html",
-      "stockCount": 37
+      "stockCount": 34
     },
     {
       "id": "5674f6e8-7541-4e82-ba4e-6503ffe10a0f",
