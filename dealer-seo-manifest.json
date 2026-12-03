@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-01T19:23:26.329Z",
-  "eligibleDealerCount": 29,
-  "pageCount": 29,
-  "sitemapUrlCount": 29,
+  "generatedAt": "2026-12-03T00:33:45.104Z",
+  "eligibleDealerCount": 32,
+  "pageCount": 32,
+  "sitemapUrlCount": 32,
   "dealers": [
     {
       "id": "66305301-95b3-4b71-8f32-8779a0688b92",
@@ -11,6 +11,14 @@
       "province": "Free State",
       "file": "mmg-ford-bethlehem.html",
       "stockCount": 6
+    },
+    {
+      "id": "48c85ce8-5850-40b9-bf73-3bbb51b059bf",
+      "name": "SCOTT AUTO BETHLEHEM",
+      "town": "Bethlehem",
+      "province": "Free State",
+      "file": "scott-auto-bethlehem.html",
+      "stockCount": 27
     },
     {
       "id": "3663e8bf-d797-4279-9ff7-9c6b991212ce",
@@ -66,7 +74,7 @@
       "town": "Boksburg",
       "province": "Gauteng",
       "file": "auto-view-pre-owned-boksburg.html",
-      "stockCount": 38
+      "stockCount": 40
     },
     {
       "id": "c2e0121e-e8bd-4846-92d2-695e7679821b",
@@ -98,7 +106,7 @@
       "town": "Pretoria",
       "province": "Gauteng",
       "file": "cmh-mazda-foton-hatfield-pretoria.html",
-      "stockCount": 37
+      "stockCount": 34
     },
     {
       "id": "1ad1b46a-6f25-407a-88b3-e6146b1434a6",
@@ -131,6 +139,30 @@
       "province": "North West",
       "file": "midcity-motors-2-klerksdorp.html",
       "stockCount": 23
+    },
+    {
+      "id": "c01fb0b7-e79b-49d8-9b8a-60251adc7fee",
+      "name": "TEN Four Auto",
+      "town": "Klerksdorp",
+      "province": "North West",
+      "file": "ten-four-auto-klerksdorp.html",
+      "stockCount": 20
+    },
+    {
+      "id": "ad0face4-dcd6-4431-a515-e098705c6b98",
+      "name": "Penta Now Potchefstroom",
+      "town": "Potchefstroom",
+      "province": "North West",
+      "file": "penta-now-potchefstroom.html",
+      "stockCount": 19
+    },
+    {
+      "id": "daf1f59c-160c-49e3-a561-aa16a09a4edd",
+      "name": "TX Auto Potchefstroom",
+      "town": "Potchefstroom",
+      "province": "North West",
+      "file": "tx-auto-potchefstroom.html",
+      "stockCount": 14
     },
     {
       "id": "493762ef-261c-4303-b5e9-31adb06444a4",
@@ -211,14 +243,6 @@
       "province": "Northern Cape",
       "file": "m-i-motors-kuruman.html",
       "stockCount": 28
-    },
-    {
-      "id": "c68de985-c1c7-4068-b2cc-ab4faf6a700e",
-      "name": "RUPPING DEALERS",
-      "town": "Kuruman",
-      "province": "Northern Cape",
-      "file": "rupping-dealers-kuruman.html",
-      "stockCount": 34
     },
     {
       "id": "5674f6e8-7541-4e82-ba4e-6503ffe10a0f",
