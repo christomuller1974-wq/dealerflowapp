@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-10T16:54:24.844Z",
-  "eligibleDealerCount": 36,
-  "pageCount": 36,
-  "sitemapUrlCount": 36,
+  "generatedAt": "2026-12-11T18:15:04.610Z",
+  "eligibleDealerCount": 35,
+  "pageCount": 35,
+  "sitemapUrlCount": 35,
   "dealers": [
     {
       "id": "66305301-95b3-4b71-8f32-8779a0688b92",
@@ -229,14 +229,6 @@
       "stockCount": 33
     },
     {
-      "id": "edec7453-75cc-489e-b70a-1792db05100e",
-      "name": "Moto Xtreme",
-      "town": "Kimberley",
-      "province": "Northern Cape",
-      "file": "moto-xtreme-kimberley.html",
-      "stockCount": 16
-    },
-    {
       "id": "529b737b-ab45-4041-b09f-88fa39f7eec5",
       "name": "Super Cars Kimberley",
       "town": "Kimberley",
@@ -274,7 +266,7 @@
       "town": "Kuruman",
       "province": "Northern Cape",
       "file": "rupping-dealers-kuruman.html",
-      "stockCount": 30
+      "stockCount": 29
     },
     {
       "id": "5674f6e8-7541-4e82-ba4e-6503ffe10a0f",
