@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-protected-route="signed-in">
 <head>
 <meta charset="UTF-8">
   <meta name="robots" content="noindex,nofollow">
@@ -303,6 +303,8 @@ body {
   }
 }
 </style>
+<style>html[data-protected-route] body{visibility:hidden}html[data-protected-route]::before{content:"Checking access…";display:block;padding:24px;font:16px Arial,sans-serif}</style>
+<script src="auth-route-guard.js"></script>
 </head>
 
 <body>
@@ -719,7 +721,7 @@ async function requireUser() {
   const { data, error } = await client.auth.getUser();
 
   if (error || !data.user) {
-    window.location.href = "login.html";
+    window.CarScoutRouteAuth.redirectToLogin();
     return false;
   }
 
@@ -977,7 +979,7 @@ async function deleteVehicle(vehicleId) {
 
 async function logout() {
   await client.auth.signOut();
-  window.location.href = "login.html";
+  window.CarScoutRouteAuth.redirectToLogin();
 }
 
 async function startDashboard() {

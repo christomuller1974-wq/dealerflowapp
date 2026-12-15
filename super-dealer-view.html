@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-protected-route="owner">
 <head>
   <meta charset="UTF-8">
   <meta name="robots" content="noindex,nofollow">
@@ -293,6 +293,8 @@
       }
     }
   </style>
+<style>html[data-protected-route] body{visibility:hidden}html[data-protected-route]::before{content:"Checking access…";display:block;padding:24px;font:16px Arial,sans-serif}</style>
+<script src="auth-route-guard.js"></script>
 </head>
 
 <body>
@@ -473,7 +475,7 @@
       } = await client.auth.getUser();
 
       if (error || !user) {
-        window.location.href = "login.html";
+        window.CarScoutRouteAuth.redirectToLogin();
         return false;
       }
 

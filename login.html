@@ -146,6 +146,7 @@
       font-weight: bold;
     }
   </style>
+<script src="auth-route-guard.js"></script>
 </head>
 <body>
 
@@ -265,11 +266,40 @@ if (error) {
 
 const userId = data.user.id;
 
-const { data: profile, error: profileError } = await client
+let { data: profile, error: profileError } = await client
   .from("profiles")
   .select("approval_status")
   .eq("id", userId)
-  .single();
+  .maybeSingle();
+
+// Email confirmation may leave profile creation until the first sign-in.
+if (!profileError && !profile) {
+  const details = data.user.user_metadata || {};
+  const field = value => typeof value === "string" ? value.trim().slice(0, 200) : "";
+  if (field(details.dealer_name) && field(details.phone) && field(details.province) && field(details.location)) {
+    const { error: insertError } = await client.from("profiles").insert({
+      id: userId,
+      dealer_name: field(details.dealer_name),
+      phone: field(details.phone),
+      whatsapp_phone: field(details.whatsapp_phone) || field(details.phone),
+      province: field(details.province),
+      location: field(details.location),
+      approval_status: "PENDING",
+      active: false,
+      is_active: false,
+      payment_status: "PENDING_VERIFICATION"
+    });
+    if (insertError) {
+      const retry = await client.from("profiles").select("approval_status").eq("id", userId).maybeSingle();
+      profile = retry.data;
+      profileError = retry.error || (!profile ? insertError : null);
+    } else {
+      profile = { approval_status: "PENDING" };
+    }
+  } else {
+    profileError = new Error("Dealer profile is missing");
+  }
+}
 
 if (profileError) {
   console.error(profileError);
@@ -295,9 +325,7 @@ if (profile && profile.approval_status === "DECLINED") {
 }
 
 setStatus("Login successful. Redirecting...");
-setTimeout(() => {
-  window.location.href = "dealer-admin.html";
-}, 800);
+window.location.replace(window.CarScoutRouteAuth.safeReturnTo(window.location.search) || "dealer-admin.html");
 
       } catch (err) {
         console.log(err);

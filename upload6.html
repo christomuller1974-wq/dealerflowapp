@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-protected-route="stock">
 <head>
 <meta charset="UTF-8" />
   <meta name="robots" content="noindex,nofollow">
@@ -248,6 +248,8 @@ button:disabled {
   }
 }
 </style>
+<style>html[data-protected-route] body{visibility:hidden}html[data-protected-route]::before{content:"Checking access…";display:block;padding:24px;font:16px Arial,sans-serif}</style>
+<script src="auth-route-guard.js"></script>
 </head>
 
 <body>
@@ -876,7 +878,7 @@ async function loadProfile() {
 const access = window.CarScoutAccess.getAccessState(profile);
 if (access.isDeclined || (profile.admin_blocked && !access.isPending)) {
     alert("Your dealer access is blocked. Please contact CarScoutZA Admin.");
-    window.location.href = "login.html";
+    window.CarScoutRouteAuth.redirectToLogin();
     return false;
 }
 if (!access.canManageStock) {
@@ -1087,7 +1089,7 @@ saveBtn.innerText = "Save Vehicle";
 
 async function logout() {
   await client.auth.signOut();
-  window.location.href = "login.html";
+  window.CarScoutRouteAuth.redirectToLogin();
 }
 
 async function init() {
@@ -1095,7 +1097,7 @@ async function init() {
     let { data, error } = await client.auth.getUser();
 
     if (error || !data.user) {
-      location.href = "login.html";
+      window.CarScoutRouteAuth.redirectToLogin();
       return;
     }
 

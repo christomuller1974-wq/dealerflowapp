@@ -440,7 +440,7 @@ async function signup() {
   const whatsappPhone = document.getElementById("whatsappPhone").value.trim();
   const location = document.getElementById("location").value.trim();
   const email = document.getElementById("email").value.trim();
-  const password = document.getElementById("password").value.trim();
+  const password = document.getElementById("password").value;
 
   if (!dealerName || !phone || !province || !location || !email || !password) {
     setStatus("Please complete all fields.");
@@ -452,7 +452,16 @@ async function signup() {
 
   const { data, error } = await client.auth.signUp({
     email: email,
-    password: password
+    password: password,
+    options: {
+      data: {
+        dealer_name: dealerName.slice(0, 200),
+        phone: phone.slice(0, 200),
+        whatsapp_phone: (whatsappPhone || phone).slice(0, 200),
+        province: province.slice(0, 200),
+        location: location.slice(0, 200)
+      }
+    }
   });
 
   if (error) {
@@ -462,8 +471,8 @@ async function signup() {
     return;
   }
 
-  if (!data.user) {
-    setStatus("Account created. Please check your email to confirm.");
+  if (!data.user || !data.session) {
+    setStatus("Please check your email to confirm your account, then sign in to finish setting up your dealer profile. If you selected a logo, please contact admin to add it after sign-in.");
     setSignupBusy(false);
     return;
   }

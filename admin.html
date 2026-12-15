@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html>
+<html data-protected-route="owner">
 <head>
   <title>CarScoutZA Admin</title>
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -200,21 +200,10 @@
       background: #dc2626;
     }
   </style>
+<style>html[data-protected-route] body{visibility:hidden}html[data-protected-route]::before{content:"Checking access…";display:block;padding:24px;font:16px Arial,sans-serif}</style>
+<script src="auth-route-guard.js"></script>
 </head>
 <body>
-
-  <!-- LOGIN -->
-  <div id="loginBox" class="login-screen">
-    <div class="login-card">
-     <h2>CarScoutZA Admin Login</h2>
-      <p>Enter your password to manage your vehicles.</p>
-
-      <input type="password" id="password" placeholder="Enter password">
-      <button type="button" onclick="login()">Unlock Admin</button>
-
-      <div id="error" class="login-error">Wrong password.</div>
-    </div>
-  </div>
 
   <!-- ADMIN PANEL -->
   <div id="adminPanel" class="hidden">
@@ -239,9 +228,7 @@
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 
   <script>
-    const ADMIN_PASSWORD = "1234";
-
-    const supabaseUrl = "https://ddmvzypiccryjndcwlre.supabase.co";
+const supabaseUrl = "https://ddmvzypiccryjndcwlre.supabase.co";
     const supabaseKey = "sb_publishable_D7saHOTE_JhSlMnSgBnIhQ_mOAOUD9s";
     const client = window.supabase.createClient(supabaseUrl, supabaseKey);
 
@@ -261,32 +248,16 @@
         .replace(/>/g, "&gt;");
     }
 
-    function login() {
-      const input = document.getElementById("password").value;
-      const error = document.getElementById("error");
-
-      if (input === ADMIN_PASSWORD) {
-        localStorage.setItem("adminLoggedIn", "true");
-        error.style.display = "none";
-        document.getElementById("loginBox").style.display = "none";
-        document.getElementById("adminPanel").style.display = "block";
-        loadCars();
-      } else {
-        error.style.display = "block";
-      }
+    async function logout() {
+      await client.auth.signOut();
+      location.replace("login.html");
     }
 
-    function logout() {
-      localStorage.removeItem("adminLoggedIn");
-      location.reload();
-    }
-
-    function checkLogin() {
-      if (localStorage.getItem("adminLoggedIn") === "true") {
-        document.getElementById("loginBox").style.display = "none";
-        document.getElementById("adminPanel").style.display = "block";
-        loadCars();
-      }
+    async function checkLogin() {
+      const result = await window.CarScoutRouteAuth.ready;
+      if (!result.ok) return;
+      document.getElementById("adminPanel").classList.remove("hidden");
+      await loadCars();
     }
 
     async function loadCars() {
@@ -463,14 +434,6 @@
       checkLogin();
     };
 
-    document.addEventListener("DOMContentLoaded", function() {
-      const passwordInput = document.getElementById("password");
-      passwordInput.addEventListener("keydown", function(event) {
-        if (event.key === "Enter") {
-          login();
-        }
-      });
-    });
   </script>
 
 </body>
