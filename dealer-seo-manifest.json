@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-15T21:43:57.513Z",
-  "eligibleDealerCount": 33,
-  "pageCount": 33,
-  "sitemapUrlCount": 33,
+  "generatedAt": "2026-12-16T13:30:02.531Z",
+  "eligibleDealerCount": 30,
+  "pageCount": 30,
+  "sitemapUrlCount": 30,
   "dealers": [
     {
       "id": "48c85ce8-5850-40b9-bf73-3bbb51b059bf",
@@ -35,14 +35,6 @@
       "province": "Free State",
       "file": "nf-auto-pty-ltd-bloemfontein.html",
       "stockCount": 21
-    },
-    {
-      "id": "6aa2d385-1072-41d2-b82c-e18f55082d4e",
-      "name": "Volschenk Motors",
-      "town": "Bloemfontein",
-      "province": "Free State",
-      "file": "volschenk-motors-bloemfontein.html",
-      "stockCount": 40
     },
     {
       "id": "8f5ef106-4b03-485e-9b88-8cbcb9908c4f",
@@ -107,14 +99,6 @@
       "province": "Gauteng",
       "file": "cmh-mazda-foton-hatfield-pretoria.html",
       "stockCount": 35
-    },
-    {
-      "id": "1ad1b46a-6f25-407a-88b3-e6146b1434a6",
-      "name": "Krubach auto",
-      "town": "Pretoria",
-      "province": "Gauteng",
-      "file": "krubach-auto-pretoria.html",
-      "stockCount": 1
     },
     {
       "id": "5e4384df-ba3f-4849-8c15-003f8bdfe0f1",
@@ -203,14 +187,6 @@
       "province": "Northern Cape",
       "file": "car-bakkie-city-kimberley.html",
       "stockCount": 38
-    },
-    {
-      "id": "d3ff4ad8-acf1-44f7-8c2b-76579d2e5a87",
-      "name": "Human Auto Kimberley",
-      "town": "Kimberley",
-      "province": "Northern Cape",
-      "file": "human-auto-kimberley.html",
-      "stockCount": 36
     },
     {
       "id": "9d74605f-9867-47b1-b2ee-fb443e339ffd",
