@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-16T13:30:02.531Z",
-  "eligibleDealerCount": 30,
-  "pageCount": 30,
-  "sitemapUrlCount": 30,
+  "generatedAt": "2026-12-17T08:29:42.079Z",
+  "eligibleDealerCount": 28,
+  "pageCount": 28,
+  "sitemapUrlCount": 28,
   "dealers": [
     {
       "id": "48c85ce8-5850-40b9-bf73-3bbb51b059bf",
@@ -27,22 +27,6 @@
       "province": "Free State",
       "file": "motus-select-bloemfontein-central.html",
       "stockCount": 19
-    },
-    {
-      "id": "ce38574f-91fa-4d7a-9a57-4b73bd5d6308",
-      "name": "NF Auto PTY Ltd",
-      "town": "Bloemfontein",
-      "province": "Free State",
-      "file": "nf-auto-pty-ltd-bloemfontein.html",
-      "stockCount": 21
-    },
-    {
-      "id": "8f5ef106-4b03-485e-9b88-8cbcb9908c4f",
-      "name": "Zijlstra's Autohaus",
-      "town": "Bloemfontein",
-      "province": "Free State",
-      "file": "zijlstra-s-autohaus-bloemfontein.html",
-      "stockCount": 26
     },
     {
       "id": "bed37d5a-3660-45e6-8094-192066d80b93",
