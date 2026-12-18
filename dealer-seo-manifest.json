@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-17T08:29:42.079Z",
-  "eligibleDealerCount": 28,
-  "pageCount": 28,
-  "sitemapUrlCount": 28,
+  "generatedAt": "2026-12-18T08:21:06.692Z",
+  "eligibleDealerCount": 29,
+  "pageCount": 29,
+  "sitemapUrlCount": 29,
   "dealers": [
     {
       "id": "48c85ce8-5850-40b9-bf73-3bbb51b059bf",
@@ -27,6 +27,14 @@
       "province": "Free State",
       "file": "motus-select-bloemfontein-central.html",
       "stockCount": 19
+    },
+    {
+      "id": "6aa2d385-1072-41d2-b82c-e18f55082d4e",
+      "name": "Volschenk Motors",
+      "town": "Bloemfontein",
+      "province": "Free State",
+      "file": "volschenk-motors-bloemfontein.html",
+      "stockCount": 40
     },
     {
       "id": "bed37d5a-3660-45e6-8094-192066d80b93",
@@ -58,7 +66,7 @@
       "town": "Cullinun",
       "province": "Gauteng",
       "file": "pandp-auction-house-cullinun.html",
-      "stockCount": 8
+      "stockCount": 9
     },
     {
       "id": "d82d0a9f-8f7e-4a73-a3b8-e98230dc7789",
@@ -210,7 +218,7 @@
       "town": "Kuruman",
       "province": "Northern Cape",
       "file": "rupping-dealers-kuruman.html",
-      "stockCount": 31
+      "stockCount": 32
     },
     {
       "id": "5674f6e8-7541-4e82-ba4e-6503ffe10a0f",
