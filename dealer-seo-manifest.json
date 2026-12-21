@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-20T08:14:49.550Z",
-  "eligibleDealerCount": 29,
-  "pageCount": 29,
-  "sitemapUrlCount": 29,
+  "generatedAt": "2026-12-21T08:59:19.659Z",
+  "eligibleDealerCount": 28,
+  "pageCount": 28,
+  "sitemapUrlCount": 28,
   "dealers": [
     {
       "id": "48c85ce8-5850-40b9-bf73-3bbb51b059bf",
@@ -51,14 +51,6 @@
       "province": "Free State",
       "file": "avatar-auto-welkom.html",
       "stockCount": 18
-    },
-    {
-      "id": "909e2e26-08dc-47be-8775-d0eebc709849",
-      "name": "Auto View Pre Owned",
-      "town": "Boksburg",
-      "province": "Gauteng",
-      "file": "auto-view-pre-owned-boksburg.html",
-      "stockCount": 40
     },
     {
       "id": "c2e0121e-e8bd-4846-92d2-695e7679821b",
@@ -218,7 +210,7 @@
       "town": "Kuruman",
       "province": "Northern Cape",
       "file": "rupping-dealers-kuruman.html",
-      "stockCount": 32
+      "stockCount": 34
     },
     {
       "id": "5674f6e8-7541-4e82-ba4e-6503ffe10a0f",
