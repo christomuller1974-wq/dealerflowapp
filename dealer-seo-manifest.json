@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-21T08:59:19.659Z",
-  "eligibleDealerCount": 28,
-  "pageCount": 28,
-  "sitemapUrlCount": 28,
+  "generatedAt": "2026-12-22T08:58:30.166Z",
+  "eligibleDealerCount": 29,
+  "pageCount": 29,
+  "sitemapUrlCount": 29,
   "dealers": [
     {
       "id": "48c85ce8-5850-40b9-bf73-3bbb51b059bf",
@@ -27,6 +27,14 @@
       "province": "Free State",
       "file": "motus-select-bloemfontein-central.html",
       "stockCount": 19
+    },
+    {
+      "id": "ce38574f-91fa-4d7a-9a57-4b73bd5d6308",
+      "name": "NF Auto PTY Ltd",
+      "town": "Bloemfontein",
+      "province": "Free State",
+      "file": "nf-auto-pty-ltd-bloemfontein.html",
+      "stockCount": 21
     },
     {
       "id": "6aa2d385-1072-41d2-b82c-e18f55082d4e",
