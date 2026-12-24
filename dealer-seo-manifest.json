@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-23T08:50:08.599Z",
-  "eligibleDealerCount": 29,
-  "pageCount": 29,
-  "sitemapUrlCount": 29,
+  "generatedAt": "2026-12-24T08:54:44.193Z",
+  "eligibleDealerCount": 30,
+  "pageCount": 30,
+  "sitemapUrlCount": 30,
   "dealers": [
     {
       "id": "48c85ce8-5850-40b9-bf73-3bbb51b059bf",
@@ -74,7 +74,7 @@
       "town": "Pretoria",
       "province": "Gauteng",
       "file": "a-n-n-motors-pretoria.html",
-      "stockCount": 38
+      "stockCount": 40
     },
     {
       "id": "16f12464-cba5-482e-b420-da88b82b0400",
@@ -179,6 +179,14 @@
       "province": "Northern Cape",
       "file": "car-bakkie-city-kimberley.html",
       "stockCount": 38
+    },
+    {
+      "id": "d3ff4ad8-acf1-44f7-8c2b-76579d2e5a87",
+      "name": "Human Auto Kimberley",
+      "town": "Kimberley",
+      "province": "Northern Cape",
+      "file": "human-auto-kimberley.html",
+      "stockCount": 36
     },
     {
       "id": "9d74605f-9867-47b1-b2ee-fb443e339ffd",
