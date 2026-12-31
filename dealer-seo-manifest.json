@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-30T09:23:33.150Z",
-  "eligibleDealerCount": 27,
-  "pageCount": 27,
-  "sitemapUrlCount": 27,
+  "generatedAt": "2026-12-31T09:29:30.390Z",
+  "eligibleDealerCount": 28,
+  "pageCount": 28,
+  "sitemapUrlCount": 28,
   "dealers": [
     {
       "id": "48c85ce8-5850-40b9-bf73-3bbb51b059bf",
@@ -139,6 +139,14 @@
       "province": "North West",
       "file": "tx-auto-potchefstroom.html",
       "stockCount": 14
+    },
+    {
+      "id": "493762ef-261c-4303-b5e9-31adb06444a4",
+      "name": "JAC MOTORS Hartswater",
+      "town": "Hartswater",
+      "province": "Northern Cape",
+      "file": "jac-motors-hartswater.html",
+      "stockCount": 8
     },
     {
       "id": "407c973e-d52f-4b23-be50-df7e77073214",
